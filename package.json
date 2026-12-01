@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@iobroker/legacy-testing": "^4.0.1",
-    "axios": "^1.21.0",
+    "axios": "^1.21.1",
     "colorette": "^2.0.20",
     "mocha": "^12.0.3",
     "puppeteer": "^25.16.0"
